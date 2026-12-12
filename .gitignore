@@ -60,3 +60,20 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Local runtime, recordings and exports
+.DS_Store
+Private/
+.models/
+Transcribe.app/
+include/sherpa-onnx/
+*.mp3
+*.MP3
+*.m4a
+*.wav
+*.aiff
+*.srt
+*.vtt
+*.docx
+*.txt
+voices.json
